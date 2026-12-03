@@ -2200,3 +2200,65 @@ body.dark .settings-panel {
     pointer-events: auto;
     cursor: pointer;
 }
+
+/* CONTACT FORM */
+.contact-form {
+    width: 100%;
+    max-width: 550px;
+    margin: 25px auto 0;
+    text-align: left;
+}
+
+.contact-form .form-group {
+    margin-bottom: 16px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--surface);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--pink);
+}
+
+.contact-form button {
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    margin-top: 5px;
+}
+
+@media (max-width: 650px) {
+    .contact-form {
+        max-width: 100%;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+}
